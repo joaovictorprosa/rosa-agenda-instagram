@@ -36,7 +36,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841404321715727"
           IG_TOKEN_INCANTO: ${{ secrets.IG_TOKEN_INCANTO }}
-          IG_USER_ID_INCANTO: ${{ vars.IG_USER_ID_INCANTO }}
+          IG_USER_ID_INCANTO: "17841477157446648"
           BASE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
         run: python3 tools/publicar.py ${{ (github.event_name == 'workflow_dispatch' && inputs.modo == 'teste') && '--teste' || '' }}
 

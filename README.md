@@ -5,7 +5,7 @@ Publica automaticamente no Instagram os posts aprovados em `agenda.json`: @rosab
 - **Como funciona:** a cada 15 minutos o GitHub Actions roda `tools/publicar.py`, que publica o que já chegou no horário e grava o resultado na própria agenda (`status`, `link`).
 - **Mídia:** fica em `docs/m/` e é servida pelo GitHub Pages, porque a Meta baixa os arquivos por link público.
 - **Token:** fica só em *Settings → Secrets → Actions*: `IG_TOKEN` (Rosa, validade de 60 dias) e `IG_TOKEN_INCANTO` (Incanto, token de usuário do sistema que não expira). Nunca em arquivo ou commit.
-- **Conta da Incanto:** o id é descoberto pelo próprio token. Se quiser fixar, crie a variável `IG_USER_ID_INCANTO` em *Settings → Secrets and variables → Actions → Variables*.
+- **Conta da Incanto:** id 17841477157446648, fixado em `publicar.yml`.
 
 ## Status de cada post
 | status | significado |

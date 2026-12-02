@@ -4,17 +4,58 @@ Uso:
   python3 tools/publicar.py           publica o que estiver no horário
   python3 tools/publicar.py --teste   só confere token, conta e arquivos (não publica nada)
 
-Variáveis de ambiente: IG_TOKEN (secret), IG_USER_ID, BASE_URL (endereço do GitHub Pages).
+Variáveis de ambiente: IG_TOKEN e IG_USER_ID (Rosa), IG_TOKEN_INCANTO e IG_USER_ID_INCANTO (Incanto;
+o id é descoberto pelo token se ficar vazio), BASE_URL (endereço do GitHub Pages).
 O token nunca é impresso.
 """
 import json, os, sys, time, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timedelta, timezone
 
-TOKEN = os.environ.get("IG_TOKEN", "").strip().strip('"').strip("'").strip()
-# token IGAA… (login do Instagram) usa graph.instagram.com; token EAA… (login do Facebook) usa graph.facebook.com
-HOST = "https://graph.facebook.com" if TOKEN.startswith("EAA") else "https://graph.instagram.com"
-API = HOST + (("/" + os.environ["API_VERSION"]) if os.environ.get("API_VERSION") else "")
-IG = os.environ.get("IG_USER_ID", "")
+def _limpo(v):
+    return (v or "").strip().strip('"').strip("'").strip()
+
+
+# Contas atendidas por esta agenda. Cada post escolhe a sua em "conta" (padrão: rosa).
+CONTAS = {
+    "rosa": dict(token=_limpo(os.environ.get("IG_TOKEN")), ig=os.environ.get("IG_USER_ID", ""), username="rosabrandstudio"),
+    "incanto": dict(token=_limpo(os.environ.get("IG_TOKEN_INCANTO")), ig=os.environ.get("IG_USER_ID_INCANTO", ""), username="pasticceriaincanto"),
+}
+TOKEN = HOST = API = IG = ""
+CONTA = None
+
+
+def usar(nome):
+    """Aponta TOKEN, HOST, API e IG para a conta do post. Devolve False se a conta não tiver token."""
+    global TOKEN, HOST, API, IG, CONTA
+    c = CONTAS.get(nome)
+    if not c or not c["token"]:
+        return False
+    CONTA, TOKEN, IG = nome, c["token"], c["ig"]
+    # token IGAA… (login do Instagram) usa graph.instagram.com; token EAA… (login do Facebook) usa graph.facebook.com
+    HOST = "https://graph.facebook.com" if TOKEN.startswith("EAA") else "https://graph.instagram.com"
+    API = HOST + (("/" + os.environ["API_VERSION"]) if os.environ.get("API_VERSION") else "")
+    if not IG and HOST.endswith("facebook.com"):
+        IG = descobrir_ig(c["username"])
+        c["ig"] = IG
+    return bool(IG)
+
+
+def descobrir_ig(username):
+    """Acha o id da conta do Instagram ligada às páginas que o token enxerga."""
+    try:
+        r = call("GET", "me/accounts", fields="instagram_business_account{id,username}", limit=100)
+    except Exception as e:
+        print(f"! não consegui listar as páginas do token: {e}")
+        return ""
+    for pg in r.get("data", []):
+        iba = pg.get("instagram_business_account") or {}
+        if iba.get("username", "").lower() == username.lower():
+            return iba["id"]
+    achadas = [ (pg.get("instagram_business_account") or {}).get("username") for pg in r.get("data", []) ]
+    print(f"! conta @{username} não encontrada nas páginas do token (achei: {achadas})")
+    return ""
+
+
 BASE = os.environ.get("BASE_URL", "").rstrip("/") + "/"
 AGENDA = os.path.join(os.path.dirname(__file__), "..", "agenda.json")
 JANELA = timedelta(hours=12)  # post atrasado mais que isso não sai sozinho
@@ -126,6 +167,7 @@ def head(u):
 
 def teste(agenda):
     ok = True
+    print(f"\n===== conta {CONTA} =====")
     tipo = "Instagram (IGAA…)" if TOKEN.startswith("IG") else "Facebook (EAA…)" if TOKEN.startswith("EAA") else "desconhecido"
     print(f"token: formato {tipo}, {len(TOKEN)} caracteres, {'tem espaço/quebra no meio' if any(c.isspace() for c in TOKEN) else 'sem espaços'}")
     if HOST.endswith("facebook.com"):
@@ -154,7 +196,7 @@ def teste(agenda):
         print(f"✓ limite de publicação: {lim.get('data', [{}])[0]}")
     except ApiErro as e:
         print(f"! não consegui ler o limite de publicação: {e}")
-    pend = [p for p in agenda["posts"] if p["status"] == "agendado"]
+    pend = [p for p in agenda["posts"] if p["status"] == "agendado" and p.get("conta", "rosa") == CONTA]
     print(f"\nConferindo arquivos de {len(pend)} posts agendados em {BASE}")
     for p in pend:
         arqs = [p["video"], p.get("capa")] if p["tipo"] == "REELS" else p["imagens"]
@@ -184,10 +226,15 @@ def main():
     devidos = [p for p in agenda["posts"] if p["status"] == "agendado" and datetime.fromisoformat(p["at"]) <= agora]
     if "--teste" not in sys.argv and not devidos:
         print("nada no horário agora"); return
-    if not TOKEN or not IG or not BASE.startswith("https://"):
-        sys.exit("faltam IG_TOKEN, IG_USER_ID ou BASE_URL")
+    if not BASE.startswith("https://"):
+        sys.exit("falta BASE_URL")
     if "--teste" in sys.argv:
-        sys.exit(0 if teste(agenda) else 1)
+        ok = True
+        for nome in sorted({p.get("conta", "rosa") for p in agenda["posts"] if p["status"] == "agendado"}):
+            if not usar(nome):
+                print(f"\n✗ conta {nome}: falta o token ou o id da conta"); ok = False; continue
+            ok = teste(agenda) and ok
+        sys.exit(0 if ok else 1)
     falhas = 0
     for post in agenda["posts"]:
         if post["status"] != "agendado":
@@ -199,8 +246,14 @@ def main():
             post["status"] = "atrasado"
             post["obs"] = "passou do horário sem publicar; reagende mudando 'at' e voltando o status para 'agendado'"
             print(f"! {post['id']}: atrasado demais, não publicado")
+            json.dump(agenda, open(AGENDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             continue
-        print(f"→ {post['id']} ({post['tipo']}) marcado para {post['at']}")
+        conta = post.get("conta", "rosa")
+        if not usar(conta):
+            falhas += 1
+            print(f"✗ {post['id']}: conta {conta} sem token ou sem id; fica agendado para a próxima rodada")
+            continue
+        print(f"→ [{conta}] {post['id']} ({post['tipo']}) marcado para {post['at']}")
         try:
             r = publicar(post)
             if r == "publicado":

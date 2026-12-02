@@ -166,6 +166,19 @@
    "publicado_em": "2026-12-01T19:00-03:00"
   },
   {
+   "at": "2026-12-03T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-03-incanto-ancora-in-tempo",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 41 Ancora in Tempo",
+   "legenda": "Boa notícia para quem ainda não fez a encomenda de Natal: estendemos o prazo! 🎄\n\nAgora dá para encomendar até 20/12. Panetones trufados, sobremesas de travessa, tortas inteiras e presentes para empresas, tudo feito à mão aqui na Incanto.\n\nAs vagas continuam limitadas pela nossa produção, então não deixa para a última hora. O catálogo completo está no link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-03-incanto-ancora-in-tempo/01.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
    "id": "2026-12-03-incanto-cinema",
    "at": "2026-12-03T19:30:00-03:00",
    "tipo": "REELS",
@@ -176,6 +189,24 @@
    "comentario": "What other kind of business deserves a website like this?",
    "status": "agendado",
    "idioma": "en"
+  },
+  {
+   "at": "2026-12-04T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-04-incanto-carrossel-come-ordinare",
+   "tipo": "CAROUSEL",
+   "titulo": "Incanto · N° 42 Come Ordinare",
+   "legenda": "Encomendar o seu Natal com a gente é simples. 👇\n\nVocê escolhe pelo catálogo, reserva pelo WhatsApp, paga metade para garantir a vaga e o restante na entrega. Depois é só combinar o melhor dia para entrega ou retirada.\n\nAs encomendas vão até 20/12 e as vagas são limitadas.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-04-incanto-carrossel-come-ordinare/01.jpg",
+    "m/2026-12-04-incanto-carrossel-come-ordinare/02.jpg",
+    "m/2026-12-04-incanto-carrossel-come-ordinare/03.jpg",
+    "m/2026-12-04-incanto-carrossel-come-ordinare/04.jpg",
+    "m/2026-12-04-incanto-carrossel-come-ordinare/05.jpg",
+    "m/2026-12-04-incanto-carrossel-come-ordinare/06.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
   },
   {
    "id": "2026-12-05-geo-ai-search",
@@ -196,6 +227,36 @@
    "status": "agendado"
   },
   {
+   "at": "2026-12-05T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-05-incanto-il-budino",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 43 Il Budino",
+   "legenda": "Tem pudim na ceia? Aqui ele é o mais pedido da casa. 🍮\n\nLiso, cremoso, sem furinho e com aquela calda de caramelo escorrendo pelos lados. Forma de 1200 ml por R$ 75.\n\nEncomendas de Natal até 20/12 pelo link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis #pudim",
+   "imagens": [
+    "m/2026-12-05-incanto-il-budino/01.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
+   "at": "2026-12-07T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-07-incanto-carrossel-la-cena-dolce",
+   "tipo": "CAROUSEL",
+   "titulo": "Incanto · N° 44 La Cena Dolce",
+   "legenda": "Não sabe quanto encomendar para a sua ceia? A gente ajuda. 😉\n\nSeparamos três sugestões, de uma mesa pequena até a ceia da família inteira. Arrasta para ver e salva para lembrar na hora de pedir.\n\nEncomendas até 20/12 pelo link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-07-incanto-carrossel-la-cena-dolce/01.jpg",
+    "m/2026-12-07-incanto-carrossel-la-cena-dolce/02.jpg",
+    "m/2026-12-07-incanto-carrossel-la-cena-dolce/03.jpg",
+    "m/2026-12-07-incanto-carrossel-la-cena-dolce/04.jpg",
+    "m/2026-12-07-incanto-carrossel-la-cena-dolce/05.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
    "id": "2026-12-08-briefing-a-marca",
    "at": "2026-12-08T12:00:00-03:00",
    "tipo": "REELS",
@@ -208,6 +269,54 @@
    "idioma": "pt"
   },
   {
+   "at": "2026-12-08T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-08-incanto-la-sorpresa",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 45 La Sorpresa",
+   "legenda": "Uva ou morango? Aqui em casa essa disputa nunca termina. 🍇🍓\n\nAs nossas surpresas estão entre as sobremesas que mais saem: fruta fresca, creme e chocolate em camadas generosas.\n\n1 litro por R$ 85 e 2 litros por R$ 149. Encomendas até 20/12 pelo link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-08-incanto-la-sorpresa/01.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
+   "at": "2026-12-09T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-09-incanto-carrossel-conservare",
+   "tipo": "CAROUSEL",
+   "titulo": "Incanto · N° 46 Conservare",
+   "legenda": "Sua encomenda chegou. E agora, como guardar? 🤍\n\nArrasta para ver como conservar o panetone, as sobremesas e as tortas para que tudo chegue à mesa no ponto certo.\n\nNossos doces não levam conservantes. São feitos para comer fresquinhos.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-09-incanto-carrossel-conservare/01.jpg",
+    "m/2026-12-09-incanto-carrossel-conservare/02.jpg",
+    "m/2026-12-09-incanto-carrossel-conservare/03.jpg",
+    "m/2026-12-09-incanto-carrossel-conservare/04.jpg",
+    "m/2026-12-09-incanto-carrossel-conservare/05.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
+   "at": "2026-12-10T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-10-incanto-carrossel-i-piu-amati",
+   "tipo": "CAROUSEL",
+   "titulo": "Incanto · N° 47 I Più Amati",
+   "legenda": "Esses são os queridinhos de quem já encomendou o Natal com a gente. ❤️\n\nPudim, surpresa de uva, surpresa de morango e pavê de panetone. Arrasta para ver cada um com os valores.\n\nAs vagas estão acabando e as encomendas vão até 20/12. Garanta o seu pelo link da bio ou no WhatsApp.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-10-incanto-carrossel-i-piu-amati/01.jpg",
+    "m/2026-12-10-incanto-carrossel-i-piu-amati/02.jpg",
+    "m/2026-12-10-incanto-carrossel-i-piu-amati/03.jpg",
+    "m/2026-12-10-incanto-carrossel-i-piu-amati/04.jpg",
+    "m/2026-12-10-incanto-carrossel-i-piu-amati/05.jpg",
+    "m/2026-12-10-incanto-carrossel-i-piu-amati/06.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
    "id": "2026-12-10-natal-ecommerce-magic",
    "at": "2026-12-10T19:30:00-03:00",
    "tipo": "REELS",
@@ -218,6 +327,24 @@
    "comentario": null,
    "status": "agendado",
    "idioma": "en"
+  },
+  {
+   "at": "2026-12-11T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-11-incanto-carrossel-i-sapori",
+   "tipo": "CAROUSEL",
+   "titulo": "Incanto · N° 48 I Sapori",
+   "legenda": "Dez recheios, um para cada tipo de pessoa da família. 😄\n\nArrasta para conhecer cada sabor dos nossos panetones trufados e conta aqui nos comentários: qual é o seu?\n\nEncomendas até 20/12 pelo link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-11-incanto-carrossel-i-sapori/01.jpg",
+    "m/2026-12-11-incanto-carrossel-i-sapori/02.jpg",
+    "m/2026-12-11-incanto-carrossel-i-sapori/03.jpg",
+    "m/2026-12-11-incanto-carrossel-i-sapori/04.jpg",
+    "m/2026-12-11-incanto-carrossel-i-sapori/05.jpg",
+    "m/2026-12-11-incanto-carrossel-i-sapori/06.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
   },
   {
    "id": "2026-12-12-luxury-lessons",
@@ -233,6 +360,45 @@
     "m/2026-12-12-luxury-lessons/06.jpg"
    ],
    "legenda": "Luxury brands have budgets most businesses will never see. But their best lessons cost nothing.\n\nAesop says less and means more. Apple puts one idea on each screen. Hermès has kept the same orange box for generations. Le Labo turned a plain typed label into its signature.\n\nNone of that is about money. It's about restraint, focus and consistency.\n\n#branding #luxurybranding #brandstrategy #smallbusiness #rosabrandstudio",
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
+   "at": "2026-12-12T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-12-incanto-al-panettone",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 49 Al Panettone",
+   "legenda": "O Natal em forma de sobremesa. 🎄\n\nNosso pavê de panetone leva panetone de chocolate em camadas com creme, e é um dos mais pedidos para a ceia.\n\n1 litro por R$ 85 e 2 litros por R$ 149. Encomendas até 20/12 pelo link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-12-incanto-al-panettone/01.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
+   "at": "2026-12-14T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-14-incanto-regali",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 50 Regali",
+   "legenda": "Ainda dá tempo de presentear a sua equipe neste Natal. 🎁\n\nCaixa com 4 docinhos, cone trufado e panetone trufado pequeno, feitos à mão para empresas que querem agradecer colaboradores e clientes.\n\nPedido mínimo de 10 unidades, com valores sob consulta. Chama no WhatsApp até 20/12 que montamos o orçamento com você.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis #presentecorporativo",
+   "imagens": [
+    "m/2026-12-14-incanto-regali/01.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
+   "at": "2026-12-15T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-15-incanto-panna-cotta",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 51 Panna Cotta",
+   "legenda": "Leve, delicada e elegante: a panna cotta é a sobremesa para quem quer terminar a ceia com algo especial. 🤍\n\n1 litro por R$ 99 e 2 litros por R$ 179.\n\nAs encomendas de Natal vão até 20/12. Chama a gente no WhatsApp ou acessa o link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-15-incanto-panna-cotta/01.jpg"
+   ],
    "comentario": null,
    "status": "agendado"
   },
@@ -267,6 +433,19 @@
    "idioma": "pt"
   },
   {
+   "at": "2026-12-17T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-17-incanto-ultimi-giorni",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 52 Ultimi Giorni",
+   "legenda": "Estamos nos últimos dias de encomenda para o Natal. ⏳\n\nPanetones trufados, sobremesas e tortas inteiras para deixar a sua ceia ainda mais especial. O prazo vai até 20/12, ou enquanto houver vagas na nossa produção.\n\nChama a gente no WhatsApp ou acessa o catálogo pelo link da bio.\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-17-incanto-ultimi-giorni/01.jpg"
+   ],
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
    "id": "2026-12-19-agenda-2027",
    "at": "2026-12-19T10:00:00-03:00",
    "tipo": "IMAGE",
@@ -275,6 +454,19 @@
     "m/2026-12-19-agenda-2027/01.jpg"
    ],
    "legenda": "🇺🇸 Now booking 2027. From a hotel in the Atacama to a salon in New Jersey, from an architecture studio to a vinyl flooring brand, we take on a few select projects each month: branding, websites and paid media creative. Link in bio.\n\n🇧🇷 Agenda 2027 aberta. Trabalhamos com poucos projetos por mês: branding, sites e criativos para mídia paga. Link na bio.\n\n#branding #webdesign #paidmedia #designstudio #2027 #rosabrandstudio",
+   "comentario": null,
+   "status": "agendado"
+  },
+  {
+   "at": "2026-12-19T18:00:00-03:00",
+   "conta": "incanto",
+   "id": "2026-12-19-incanto-ultima-chiamata",
+   "tipo": "IMAGE",
+   "titulo": "Incanto · N° 53 Ultima Chiamata",
+   "legenda": "Última chamada! 🔔\n\nAs encomendas de Natal da Incanto vão só até 20/12. Se ainda tem alguém da família esperando o panetone ou a sobremesa da ceia, é agora.\n\nWhatsApp 62 99274-7751 ou link da bio. Obrigado por fazer parte do nosso Natal. 🤍\n\n#pasticceriaincanto #panetonetrufado #natalanapolis #confeitariaartesanal #anapolis",
+   "imagens": [
+    "m/2026-12-19-incanto-ultima-chiamata/01.jpg"
+   ],
    "comentario": null,
    "status": "agendado"
   },

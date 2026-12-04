@@ -1,0 +1,44 @@
+name: Feed do Instagram (site Incanto)
+
+# Atualiza docs/feed/incanto.json, que o site incantopasticceria.com.br lê
+# para mostrar os posts mais recentes. Roda sozinho a cada 3 horas.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-incanto
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            docs/feed
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+
+      - name: Gerar feed
+        env:
+          IG_TOKEN_INCANTO: ${{ secrets.IG_TOKEN_INCANTO }}
+          IG_USER_ID_INCANTO: "17841477157446648"
+          BASE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+        run: python3 tools/feed.py
+
+      - name: Salvar
+        run: |
+          git add -A docs/feed
+          git diff --cached --quiet && exit 0
+          git config user.name "agenda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "feed: posts do Instagram da Incanto"
+          for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break; sleep 5; done

@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rosa Brand Studio">
-<meta property="og:title" content="Rosa Brand Studio · Marcas que parecem o que já são">
+<meta property="og:title" content="Rosa Brand Studio · Sua empresa já é boa. Sua marca precisa mostrar isso.">
 <meta property="og:description" content="Estratégia, identidade visual, sites e apps para negócios que já entregam qualidade e precisam de uma imagem à altura.">
 <meta property="og:url" content="https://rosabrandstudio.vercel.app/">
 <meta property="og:image" content="https://rosabrandstudio.vercel.app/og.jpg">
@@ -103,7 +103,7 @@ body.open .drawer{clip-path:inset(0 0 0 0)}
 .clip.in img{transform:scale(1)}
 
 /* hero */
-.hero{min-height:100svh;display:grid;grid-template-columns:1fr;gap:clamp(18px,2.5vw,36px);align-content:end;padding-top:120px;padding-bottom:48px;position:relative}
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(18px,2.5vw,36px);align-content:end;padding-top:120px;padding-bottom:48px;position:relative}
 .wm{position:absolute;font-weight:700;letter-spacing:-.06em;line-height:.75;color:var(--ink);z-index:-1;pointer-events:none;user-select:none;font-size:clamp(18rem,52vw,46rem)}
 .hero .wm{right:-6vw;top:2vh}
 .hero h1{font-size:clamp(2.7rem,6.6vw,7.4rem);line-height:.98;letter-spacing:-.035em;font-weight:700;margin:22px 0 26px;max-width:13em}
@@ -135,7 +135,7 @@ body.open .drawer{clip-path:inset(0 0 0 0)}
 .talk b{display:block;font-size:.88rem;font-weight:600}.talk small{display:block;font-size:.74rem;color:var(--muted);font-weight:300}
 .talk .pip{margin-left:6px}
 /* logofólio */
-.lf{grid-column:1/-1;margin-top:clamp(10px,2vw,24px)}
+.lf{grid-column:1/-1;min-width:0;margin-top:clamp(10px,2vw,24px)}
 .lf-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:16px}
 .lf-hint{font-size:.74rem;color:var(--muted);font-weight:300}
 .lf-view{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -511,7 +511,7 @@ body.swap [data-i]{opacity:0}
   <div class="wm" aria-hidden="true">Ro</div>
   <div>
     <div class="kicker rv" data-i="hero.kicker">Estúdio de branding e web · Anápolis, Brasil</div>
-    <h1 data-split data-i="hero.title"><b>Marcas que parecem</b> <span class="thin">o que já são.</span></h1>
+    <h1 data-split data-i="hero.title"><b>Sua empresa já é boa.</b> <span class="thin">Sua marca precisa mostrar isso.</span></h1>
     <p class="lead rv" data-i="hero.lead">Estratégia, identidade e sites para negócios que já entregam qualidade e precisam de uma imagem à altura.</p>
     <div class="ctas rv">
       <a href="#contato" class="btn btn-w mg" data-contact><span data-i="hero.cta1">Iniciar um projeto</span> <span class="arr">→</span></a>
@@ -786,7 +786,7 @@ function buildLogos(){const t={brand:{pt:"Identidade visual",en:"Visual identity
 const STRIP=["inc1","t_cover","a_cover","n_p13","evolt_app","s_cover","v_p21","ms_story","n_p16","inc8","v_p19","a_fila","t_site","n_p19","inc5","ms_cover"];
 const T={
 pt:{"nav.cases":"Cases","nav.services":"Serviços","nav.about":"Sobre","nav.contact":"Contato","nav.cta":"Iniciar projeto","cur.view":"Ver",
-"hero.kicker":"Estúdio de branding e web · Anápolis, Brasil","hero.title":"<b>Marcas que parecem</b> <span class='thin'>o que já são.</span>","hero.lead":"Estratégia, identidade e sites para negócios que já entregam qualidade e precisam de uma imagem à altura.","hero.cta1":"Iniciar um projeto","hero.cta2":"Ver os cases","host.role":"Fundador e diretor criativo","talk.t":"Fale direto com o João","lf.k":"Marcas que criamos","lf.h":"Passe o mouse para ver nas cores originais","host.status":"Agenda aberta para 2027","fact1":"anos desenhando marcas e sites","fact2":"clientes no Brasil, Estados Unidos e Chile","fact3":"sites e conteúdo em três idiomas",
+"hero.kicker":"Estúdio de branding e web · Anápolis, Brasil","hero.title":"<b>Sua empresa já é boa.</b> <span class='thin'>Sua marca precisa mostrar isso.</span>","hero.lead":"Estratégia, identidade e sites para negócios que já entregam qualidade e precisam de uma imagem à altura.","hero.cta1":"Iniciar um projeto","hero.cta2":"Ver os cases","host.role":"Fundador e diretor criativo","talk.t":"Fale direto com o João","lf.k":"Marcas que criamos","lf.h":"Passe o mouse para ver nas cores originais","host.status":"Agenda aberta para 2027","fact1":"anos desenhando marcas e sites","fact2":"clientes no Brasil, Estados Unidos e Chile","fact3":"sites e conteúdo em três idiomas",
 "marquee":["Branding","Identidade visual","Sites","Direção de arte","Posicionamento","Landing pages"],
 "man.k":"Nosso ponto de vista","man.t":"Estratégia antes da estética. Design sem posicionamento ganha elogio. Design com posicionamento ganha contrato.",
 "cases.k":"Cases selecionados","cases.t":"<b>Cada projeto,</b> <span class='thin'>um problema diferente.</span>","cases.p":"Marcas, sites e apps. Cada projeto começou pelo negócio, não pela tela.",
@@ -801,7 +801,7 @@ pt:{"nav.cases":"Cases","nav.services":"Serviços","nav.about":"Sobre","nav.cont
 "ab.k":"Quem está por trás","ab.t":"<b>Você fala direto</b> <span class='thin'>com quem desenha.</span>","ab.bio":"<p>Sou João Víctor Rosa. Há 12 anos desenho marcas, sites e campanhas, de incorporadoras a confeitarias.</p><p>A Rosa nasceu para levar esse repertório a negócios que querem crescer sem parecer genéricos. Do briefing à entrega, quem conduz o seu projeto sou eu.</p>","ab.q":"<b>Um logo é o que as pessoas veem.</b> <span class='thin'>Uma marca é o que elas confiam.</span>","kv1":"Base","kv2":"Clientes","kv2b":"Brasil, EUA e Chile","kv3":"Experiência","kv3b":"12 anos",
 "ct.k":"Contato","ct.t":"<b>Vamos</b> <span class='thin'>conversar?</span>","ct.p":"Conte em poucas linhas o que o seu negócio precisa. A gente responde com os próximos passos e um prazo realista.","ct.btn":"Iniciar<br>projeto","ct.wa":"Enviar mensagem","ft.loc":"Anápolis, Goiás, Brasil · Atendendo no mundo todo","ft.top":"Voltar ao topo"},
 en:{"nav.cases":"Work","nav.services":"Services","nav.about":"About","nav.contact":"Contact","nav.cta":"Start a project","cur.view":"View",
-"hero.kicker":"Branding & web studio · Based in Brazil","hero.title":"<b>We make brands look</b> <span class='thin'>as good as they already are.</span>","hero.lead":"Strategy, identity and websites for businesses that already deliver quality and need an image that lives up to it.","hero.cta1":"Start a project","hero.cta2":"See the work","host.role":"Founder & creative director","talk.t":"Talk directly to João","lf.k":"Brands we created","lf.h":"Hover to see the original colors","host.status":"Now booking 2027","fact1":"years designing brands and websites","fact2":"clients in Brazil, the US and Chile","fact3":"websites and content in three languages",
+"hero.kicker":"Branding & web studio · Based in Brazil","hero.title":"<b>Your business is already good.</b> <span class='thin'>Your brand needs to show it.</span>","hero.lead":"Strategy, identity and websites for businesses that already deliver quality and need an image that lives up to it.","hero.cta1":"Start a project","hero.cta2":"See the work","host.role":"Founder & creative director","talk.t":"Talk directly to João","lf.k":"Brands we created","lf.h":"Hover to see the original colors","host.status":"Now booking 2027","fact1":"years designing brands and websites","fact2":"clients in Brazil, the US and Chile","fact3":"websites and content in three languages",
 "marquee":["Branding","Visual identity","Websites","Art direction","Positioning","Landing pages"],
 "man.k":"Our point of view","man.t":"Strategy before aesthetics. Design without positioning earns compliments. Design with positioning earns contracts.",
 "cases.k":"Selected work","cases.t":"<b>Every project,</b> <span class='thin'>a different problem.</span>","cases.p":"Brands, websites and apps. Every project started with the business, not the screen.",
@@ -816,7 +816,7 @@ en:{"nav.cases":"Work","nav.services":"Services","nav.about":"About","nav.contac
 "ab.k":"The person behind it","ab.t":"<b>You talk directly</b> <span class='thin'>to the designer.</span>","ab.bio":"<p>I'm João Víctor Rosa. For 12 years I've designed brands, websites and campaigns, from real estate developers to pastry shops.</p><p>Rosa exists to bring that experience to businesses that want to grow without looking generic. From brief to delivery, I lead your project myself.</p>","ab.q":"<b>A logo is what people see.</b> <span class='thin'>A brand is what they trust.</span>","kv1":"Based in","kv2":"Clients","kv2b":"Brazil, US and Chile","kv3":"Experience","kv3b":"12 years",
 "ct.k":"Contact","ct.t":"<b>Let's</b> <span class='thin'>talk?</span>","ct.p":"Tell us in a few lines what your business needs. We'll reply with next steps and a realistic timeline.","ct.btn":"Start a<br>project","ct.wa":"Send a message","ft.loc":"Anápolis, Goiás, Brazil · Working worldwide","ft.top":"Back to top"},
 es:{"nav.cases":"Proyectos","nav.services":"Servicios","nav.about":"Nosotros","nav.contact":"Contacto","nav.cta":"Iniciar proyecto","cur.view":"Ver",
-"hero.kicker":"Estudio de branding y web · Desde Brasil","hero.title":"<b>Hacemos que las marcas se vean</b> <span class='thin'>tan bien como ya son.</span>","hero.lead":"Estrategia, identidad y sitios web para negocios que ya ofrecen calidad y necesitan una imagen a la altura.","hero.cta1":"Iniciar un proyecto","hero.cta2":"Ver los proyectos","host.role":"Fundador y director creativo","talk.t":"Habla directo con João","lf.k":"Marcas que creamos","lf.h":"Pasa el cursor para ver los colores originales","host.status":"Agenda abierta para 2027","fact1":"años diseñando marcas y sitios web","fact2":"clientes en Brasil, Estados Unidos y Chile","fact3":"sitios y contenido en tres idiomas",
+"hero.kicker":"Estudio de branding y web · Desde Brasil","hero.title":"<b>Tu empresa ya es buena.</b> <span class='thin'>Tu marca tiene que mostrarlo.</span>","hero.lead":"Estrategia, identidad y sitios web para negocios que ya ofrecen calidad y necesitan una imagen a la altura.","hero.cta1":"Iniciar un proyecto","hero.cta2":"Ver los proyectos","host.role":"Fundador y director creativo","talk.t":"Habla directo con João","lf.k":"Marcas que creamos","lf.h":"Pasa el cursor para ver los colores originales","host.status":"Agenda abierta para 2027","fact1":"años diseñando marcas y sitios web","fact2":"clientes en Brasil, Estados Unidos y Chile","fact3":"sitios y contenido en tres idiomas",
 "marquee":["Branding","Identidad visual","Sitios web","Dirección de arte","Posicionamiento","Landing pages"],
 "man.k":"Nuestro punto de vista","man.t":"Estrategia antes que estética. El diseño sin posicionamiento gana elogios. El diseño con posicionamiento gana contratos.",
 "cases.k":"Proyectos seleccionados","cases.t":"<b>Cada proyecto,</b> <span class='thin'>un problema distinto.</span>","cases.p":"Marcas, sitios web y apps. Cada proyecto empezó por el negocio, no por la pantalla.",
